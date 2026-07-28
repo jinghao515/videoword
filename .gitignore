@@ -1,0 +1,5 @@
+mineru/.env
+.runtime/
+.codex-diagnostics/
+__pycache__/
+*.pyc

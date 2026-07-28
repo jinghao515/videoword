@@ -1,0 +1,41 @@
+{
+  "title": "运行时输出测试",
+  "unsupported_policy": "mark",
+  "sections": [
+    {
+      "heading": "正文",
+      "sentences": [
+        {
+          "text": "《马克思与燕妮终身相守》写道，马克思与燕妮终身相守的深沉爱情在世界传为佳话。",
+          "status": "supported",
+          "evidence_ids": ["sample-1"]
+        },
+        {
+          "text": "这是一句暂时没有知识库证据的测试文本。",
+          "status": "unsupported",
+          "evidence_ids": []
+        },
+        {
+          "text": "这句话只用于展示冲突标记，不陈述具体史实。",
+          "status": "conflict",
+          "factual": false,
+          "unique_winner": true,
+          "evidence_ids": []
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "sample-1",
+      "source_path": "word/zrsy7/zhishi/马克思与燕妮终身相守_柏库.pdf",
+      "locator": {
+        "page_start": 1,
+        "page_end": 1
+      },
+      "trust_level": 2,
+      "parser_quality": "ok",
+      "excerpt": "终身相守 马克思与燕妮。马克思与爱人燕妮终身相守的深沉爱情在世界传为佳话。卡尔·马克思1818年5月5日出生于摩塞尔河畔特利尔的一个普通市民家庭。出生贵族的燕妮·冯·威斯特伦的家离马克思的家只有几分钟的路程。"
+    }
+  ]
+}

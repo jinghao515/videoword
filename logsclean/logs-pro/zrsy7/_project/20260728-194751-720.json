@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "mode": "pro",
+  "target": "zrsy7/C",
+  "scope": "project",
+  "level": "C",
+  "estimated_bytes": 1249905413,
+  "targets": [
+    "D:\\videoword\\word\\zrsy7"
+  ],
+  "removed_bytes": 1249905413,
+  "completed_at": "2026-07-28T11:47:52.092412+00:00"
+}

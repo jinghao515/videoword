@@ -1,0 +1,4 @@
+interface:
+  display_name: "videoword"
+  short_description: "Run local videoword projects with RAG and Codex"
+  default_prompt: "Use $videoword to run the selected videoword project with local retrieval and the current conversation model."
